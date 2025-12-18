@@ -1,0 +1,102 @@
+
+    /* background-color:rgb(154, 201, 207); */
+
+/* .b1 {
+    background-image: url("./abstract-hand-drawn-blue-organic-shapes-background-with-wavy-lines-and-dots-decoration-on-white-background-minimal-style-vector.jpg"); 
+    background-size: cover;         
+    background-repeat: no-repeat;   
+    background-position: center;    
+    height: 100vh;                  
+    margin: 0;                      
+} */
+
+.sub-title{
+    color:whitesmoke;
+    font-size: 50px;
+}
+
+h1{
+    color:antiquewhite;
+    font-size: 50px;
+    font-family: fantasy;
+}
+nav{
+  color: antiquewhite;
+}
+
+.m{
+    display: inline-block;
+    padding: 12px 25px;        
+    margin: 10px;              
+    background: #d8e1ea;       
+    color: white;
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+     font-family:cursive;
+    transition: 0.3s;          
+}
+.b{
+    display: inline-block;
+    padding: 6px 3px;        
+    margin: 10px;              
+    background: #0971da;       
+    color: white;
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+    font-family:cursive;
+    transition: 0.3s;
+}
+.c{
+    display: inline-block;
+    padding: 6px 3px;        
+    margin: 10px;              
+    background: #0971da;       
+    color: white;
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+    transition: 0.3s;
+      font-family:cursive;
+}
+.d{
+    display: inline-block;
+    padding: 6px 3px;        
+    margin: 10px;              
+    background: #0971da;       
+    color: white;
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+    transition: 0.3s;
+     font-family:cursive;
+}
+.e{
+    display: inline-block;
+    padding: 6px 3px;        
+    margin: 10px;              
+    background: #0971da;       
+    color: white;
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+    transition: 0.3s;
+     font-family:cursive;
+}
+div{
+    display: inline-block;
+    padding: 15px 15px;                     
+    background: #d8e1ea;       
+    color: rgb(87, 85, 124);
+    text-decoration: none;     
+    border-radius: 10px;       
+    font-weight: bold;
+    font-family:cursive;
+}
+H2{
+    color:rgb(61, 64, 65);
+    font-size: 30px;
+    font-family: fantasy;
+}
+
